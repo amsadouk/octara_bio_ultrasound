@@ -25,21 +25,6 @@ Every part is modelled in 3D at its real size. Every chip uses the manufacturer'
 | **Kit** | Cardiac phased array (64 el., 2.7 MHz), endocavity (6.5 MHz, R10), motorised 3D/4D (FAULHABER AM1524 + MXL belt), passive CW Doppler pencil (2 MHz), rigid case with cut foam |
 | **Calculated** | Axial / lateral resolution at focus: 0.15 / 0.32 mm (linear) and 0.33 / 1.62 mm (convex). Penetration about 75 / 162 mm. Up to 94 / 30 frames/s. Full results in [calc/note_de_calcul.md](calc/note_de_calcul.md) |
 
-## Status: what is finished and what is not
-
-| Item | State |
-|---|---|
-| Mechanics: 90 parts (probes, display unit, case) | **Finished**: STEP + STL for each part, collision checks in [docs/verification](docs/verification) |
-| Digital board (probe), 10 layers | **Routed**, 0 errors. Gerber, drill, placement: [hardware/electronics/boards/dig_board](hardware/electronics/boards/dig_board) |
-| Charge-port board (display unit), 4 layers | **Routed**, 0 errors. Gerber ready |
-| 3D/4D motor board, 4 layers | **Routed**, 0 errors. Gerber ready |
-| TX/RX board (probe) | **Placed, not routed.** TI gives the TX7332 pinout only on request. The AFE5832LP ball map comes from a forum schematic and must be checked |
-| Main board (display unit) | **Placed, not routed.** The LPDDR4 routing (length and impedance matching) needs a professional PCB designer |
-| Firmware and software (FPGA, FX3, application) | **Not written** |
-| Calculations and B-mode simulation | Done (see `calc/` and `sim/`) |
-
-The boards were routed by our own scripts, then checked by an independent Gerber reader for spacing, continuity and shorts. Impedance and length matching of the high-speed links are **not** done. Get every board reviewed by a PCB designer before ordering. Details: [docs/composants_reels.md](docs/composants_reels.md) (French).
-
 ## Buying the parts
 
 **[docs/PARTS.md](docs/PARTS.md)** lists every orderable part with its manufacturer part number. The complete bills of materials are in [hardware/bom](hardware/bom).
