@@ -1,0 +1,5 @@
+e 32 instances, 1338 solids
+Traceback (most recent call last):
+  File "%USERPROFILE%\AppData\Local\OctaraEngineer\workspace\exports\echographe_MBG\scripts\pcb\collide.py", line 84, in <module>
+    from OCP.TopTools import TopTools_ListOfShape
+ImportError: cannot import name 'TopTools_ListOfShape' from 'OCP.TopTools' (%USERPROFILE%\octara_engineer\.venv\Lib\site-packages\OCP\TopTools\__init__.py)

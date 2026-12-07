@@ -1,0 +1,10 @@
+Carte numerique (dig_board) - fichiers de fabrication generes le 02/12/2026
+
+Dimensions : 113.0 x 35.0 mm   Epaisseur : 1.0 mm   Couches : 10
+Signaux : L1, L3, L5, L6, L8, L10   Plans : L2 (GND), L4 (1V0 / 1V2 / 1V8), L7 (2V5 / 3V3 / 5V), L9 (GND)
+Piste et isolement mini : 0.10 mm   Via : 0.40 / 0.20 mm, 888 vias traversants, recouverts de vernis
+Reseaux : 209   Composants : 155   Finition : ENIG   Vernis : vert   Serigraphie : blanche
+
+Routage controle par calcul (ecart mini, continuite de chaque reseau, vias d'alimentation sur leur plan) : 0 defaut.
+NON FAIT : simulation et essai du circuit, adaptation des paires rapides (LVDS, USB 3) en longueur et en impedance,
+empilage valide avec un fabricant, revue par un concepteur de cartes. Ces etapes sont necessaires avant commande.

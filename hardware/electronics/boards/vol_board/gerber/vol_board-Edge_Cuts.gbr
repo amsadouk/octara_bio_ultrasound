@@ -1,0 +1,17 @@
+G04 OCTARA - scripts/pcb/gerber.py*
+%FSLAX46Y46*%
+%MOMM*%
+%TF.GenerationSoftware,OCTARA,gerber.py,1.0*%
+%TF.CreationDate,2026-12-02T22:29:54+00:00*%
+%TF.FileFunction,Profile,NP*%
+%TF.FilePolarity,Positive*%
+%TF.SameCoordinates,Original*%
+%ADD10C,0.1000*%
+D10*
+X-8600000Y-12200000D02*
+G01*
+X9600000Y-12200000D01*
+X9600000Y12200000D01*
+X-8600000Y12200000D01*
+X-8600000Y-12200000D01*
+M02*

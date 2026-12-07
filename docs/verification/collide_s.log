@@ -1,0 +1,9 @@
+s 35 instances, 1225 solids
+1198 groups, 4169 pairs
+   slow 325 s 8_hd_bot_cw Skin 0_afe_board 429
+   slow 102 s 5_hd_grip Grip 0_afe_board 120
+   slow 26 s 0_afe_board J3 3_hd_harness 1
+   slow 33 s 0_afe_board J3 8   slow 31 s 1_dig_board J1 3_hd_harness CoaxGrey
+   slow 25 s 1_dig_board J1 7_hd_top_cw Skin
+   slow 22 s 1_dig_board SW1 3_hd_harness WireRed
+   slow 21 s 1_dig_board SW1 3_hd_harness WireRed

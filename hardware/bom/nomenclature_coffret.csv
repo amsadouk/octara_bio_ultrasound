@@ -1,0 +1,124 @@
+﻿Ensemble;Repere;Designation;Quantite;Materiaux;Masse unitaire (g)
+Sonde endocavitaire;afe_board;Carte analogique TX/RX (AFE5832LP x2, TX7332 x2, HV2701 x16);1;abs, alumina, brass, copper, fr4, gold, pa66_gf30, steel;14,14
+Sonde endocavitaire;dig_board;Carte numerique (Artix-7 XC7A100T, FX3 USB 3, alimentation);1;abs, alumina, brass, copper, fr4, fused_silica, gold, pa66_gf30, pmma, steel;11,45
+Sonde endocavitaire;probe_frame;Chassis / dissipateur sonde (Al 6061-T6 usine);1;aluminium_6061, silicone;28,51
+Sonde endocavitaire;hd_harness;Faisceau interne USB 3 vers la sortie arriere;1;copper, pa66_gf30, pvc, steel, tpu;1,19
+Sonde endocavitaire;hd_boot;Manchon anti-pliage arriere (TPU);1;tpu;2,01
+Sonde endocavitaire;hd_grip;Bague de prise TPE de poignee commune;1;tpu;2,48
+Sonde endocavitaire;hd_button;Touche Freeze et guides de lumiere de poignee commune;1;polycarbonate, silicone;0,39
+Sonde endocavitaire;hd_top;Coque superieure de poignee commune;1;abs;12,69
+Sonde endocavitaire;hd_bot;Coque inferieure de poignee commune;1;abs;13,24
+Sonde endocavitaire;e_nose;Tige et embout endocavitaires (PEEK);1;abs, polycarbonate;19,4
+Sonde endocavitaire;e_stack;Tete endocavitaire 6.5 MHz - empilement acoustique (128 el., R10, 150 deg);1;alumina, copper, pet, pmma, silicone;19,73
+Sonde endocavitaire;label_e;Etiquette sonde endocavitaire  r10;1;pet, polycarbonate;0,21
+Sonde endocavitaire;standoff_m16;Entretoise hexagonale M1.6 F-F 3.5 mm (laiton nickele);4;brass;0,22
+Sonde endocavitaire;standoff_m16_45;Entretoise hexagonale M1.6 F-F 4.5 mm (laiton nickele);4;brass;0,29
+Sonde endocavitaire;screw_m16x4;Vis M1.6x4 tete cylindrique bombee Torx T5 (A2);8;stainless_304;0,1
+Sonde endocavitaire;screw_m16x6;Vis M1.6x6 tete cylindrique bombee Torx T5 (A2);4;stainless_304;0,12
+Sonde cardiaque;afe_board;Carte analogique TX/RX (AFE5832LP x2, TX7332 x2, HV2701 x16);1;abs, alumina, brass, copper, fr4, gold, pa66_gf30, steel;14,14
+Sonde cardiaque;dig_board;Carte numerique (Artix-7 XC7A100T, FX3 USB 3, alimentation);1;abs, alumina, brass, copper, fr4, fused_silica, gold, pa66_gf30, pmma, steel;11,45
+Sonde cardiaque;probe_frame;Chassis / dissipateur sonde (Al 6061-T6 usine);1;aluminium_6061, silicone;28,51
+Sonde cardiaque;hd_harness;Faisceau interne USB 3 vers la sortie arriere;1;copper, pa66_gf30, pvc, steel, tpu;1,19
+Sonde cardiaque;hd_boot;Manchon anti-pliage arriere (TPU);1;tpu;2,01
+Sonde cardiaque;hd_grip;Bague de prise TPE de poignee commune;1;tpu;2,48
+Sonde cardiaque;hd_button;Touche Freeze et guides de lumiere de poignee commune;1;polycarbonate, silicone;0,39
+Sonde cardiaque;hd_top_cw;Coque superieure de poignee commune (cardiaque, prises CW);1;abs;12,58
+Sonde cardiaque;hd_bot_cw;Coque inferieure de poignee commune (cardiaque, prises CW);1;abs;13,1
+Sonde cardiaque;s_nose;Nez cardiaque - cadre de lentille (PC medical);1;abs, polycarbonate;3,89
+Sonde cardiaque;s_stack;Tete cardiaque 2.7 MHz - empilement acoustique (64 el. au pas de 0.28 mm);1;alumina, copper, pet, pmma, silicone;9,05
+Sonde cardiaque;s_cw;Coaxiaux internes du mode CW (embases LEMO vers J2);1;copper, pet, pvc;0,22
+Sonde cardiaque;label_s;Etiquette sonde cardiaque  phased array;1;pet, polycarbonate;0,21
+Sonde cardiaque;lemo_era;LEMO ERA.00.250.CTL (embase coaxiale 50 ohm);2;brass, ptfe;3,59
+Sonde cardiaque;standoff_m16;Entretoise hexagonale M1.6 F-F 3.5 mm (laiton nickele);4;brass;0,22
+Sonde cardiaque;standoff_m16_45;Entretoise hexagonale M1.6 F-F 4.5 mm (laiton nickele);4;brass;0,29
+Sonde cardiaque;screw_m16x4;Vis M1.6x4 tete cylindrique bombee Torx T5 (A2);8;stainless_304;0,1
+Sonde cardiaque;screw_m16x6;Vis M1.6x6 tete cylindrique bombee Torx T5 (A2);4;stainless_304;0,12
+Sonde 3D/4D;afe_board;Carte analogique TX/RX (AFE5832LP x2, TX7332 x2, HV2701 x16);1;abs, alumina, brass, copper, fr4, gold, pa66_gf30, steel;14,14
+Sonde 3D/4D;dig_board;Carte numerique (Artix-7 XC7A100T, FX3 USB 3, alimentation);1;abs, alumina, brass, copper, fr4, fused_silica, gold, pa66_gf30, pmma, steel;11,45
+Sonde 3D/4D;probe_frame;Chassis / dissipateur sonde (Al 6061-T6 usine);1;aluminium_6061, silicone;28,51
+Sonde 3D/4D;hd_harness;Faisceau interne USB 3 vers la sortie arriere;1;copper, pa66_gf30, pvc, steel, tpu;1,19
+Sonde 3D/4D;hd_boot;Manchon anti-pliage arriere (TPU);1;tpu;2,01
+Sonde 3D/4D;hd_grip;Bague de prise TPE de poignee commune;1;tpu;2,48
+Sonde 3D/4D;hd_button;Touche Freeze et guides de lumiere de poignee commune;1;polycarbonate, silicone;0,39
+Sonde 3D/4D;hd_top;Coque superieure de poignee commune;1;abs;12,69
+Sonde 3D/4D;hd_bot;Coque inferieure de poignee commune;1;abs;13,24
+Sonde 3D/4D;v_nose;Coque evasee de la tete 4D (PC medical);1;abs, polycarbonate;15,6
+Sonde 3D/4D;v_bezel;Lunette du dome 4D (PC medical);1;polycarbonate;10,07
+Sonde 3D/4D;v_dome;Dome acoustique du volume 4D (PMP / TPX, 1.4 mm);1;polycarbonate;7,46
+Sonde 3D/4D;v_chamber;Chambre a huile du volume 4D (Al 6061 usine);1;abs, aluminium_6061, silicone, stainless_304;24,78
+Sonde 3D/4D;v_cradle;Berceau 4D et reseau convexe R40 (128 el.);1;abs, alumina, aluminium_7075, pet, pmma, silicone, stainless_304, steel;25,24
+Sonde 3D/4D;v_motor;Moteur pas a pas FAULHABER AM1524 (24 pas/tr, 6 mNm);1;aluminium_6061, copper, fr4, pet, stainless_304;7,85
+Sonde 3D/4D;v_plate;Platine moteur (Al, 1.5 mm) et vis M1.6;1;aluminium_6061, stainless_304;2,21
+Sonde 3D/4D;v_belt;Courroie MXL 44 dents x 3.2 mm et poulie moteur 12 dents;1;aluminium_6061, rubber;0,63
+Sonde 3D/4D;v_pulley;Poulie MXL 36 dents du berceau;1;aluminium_6061;2,53
+Sonde 3D/4D;v_bearings;Roulements 4x9x2.5 et joint d'axe FKM;1;rubber, steel;1,33
+Sonde 3D/4D;v_loops;Nappes souples du berceau 4D (2 x 64 pistes);1;pet;0,2
+Sonde 3D/4D;v_wires;Cablage de la tete 4D (AWG 32);1;pvc;0,17
+Sonde 3D/4D;label_v;Etiquette sonde volume 3d / 4d  r40;1;pet, polycarbonate;0,21
+Sonde 3D/4D;vol_board;Carte de commande 3D/4D (pas a pas, angle absolu);1;abs, alumina, copper, fr4, gold, steel;0,79
+Sonde 3D/4D;screw_m16x4;Vis M1.6x4 tete cylindrique bombee Torx T5 (A2);10;stainless_304;0,1
+Sonde 3D/4D;standoff_m16;Entretoise hexagonale M1.6 F-F 3.5 mm (laiton nickele);4;brass;0,22
+Sonde 3D/4D;standoff_m16_45;Entretoise hexagonale M1.6 F-F 4.5 mm (laiton nickele);4;brass;0,29
+Sonde 3D/4D;screw_m16x6;Vis M1.6x6 tete cylindrique bombee Torx T5 (A2);4;stainless_304;0,12
+Sonde double tete;standoff_m16;Entretoise hexagonale M1.6 F-F 3.5 mm (laiton nickele);4;brass;0,22
+Sonde double tete;standoff_m16_45;Entretoise hexagonale M1.6 F-F 4.5 mm (laiton nickele);4;brass;0,29
+Sonde double tete;screw_m16x4;Vis M1.6x4 tete cylindrique bombee Torx T5 (A2);10;stainless_304;0,1
+Sonde double tete;screw_m16x6;Vis M1.6x6 tete cylindrique bombee Torx T5 (A2);4;stainless_304;0,12
+Sonde double tete;lin_nose;Nez lineaire - cadre de lentille (PC medical);1;polycarbonate;2,03
+Sonde double tete;conv_nose;Nez convexe - cadre de lentille (PC medical);1;polycarbonate;2,8
+Sonde double tete;strain_relief;Manchon anti-pliage (TPU) sortie cable;1;abs, tpu;1,8
+Sonde double tete;probe_shell_top;Coque superieure sonde (PC/ABS medical) v2;1;abs;12,15
+Sonde double tete;probe_shell_bot;Coque inferieure sonde (PC/ABS medical) v2;1;abs;12,58
+Sonde double tete;probe_grip;Bague de prise TPE surmoulee (bi-matiere, affleurante);1;tpu;2,38
+Sonde double tete;afe_board;Carte analogique TX/RX (AFE5832LP x2, TX7332 x2, HV2701 x16);1;abs, alumina, brass, copper, fr4, gold, pa66_gf30, steel;14,14
+Sonde double tete;dig_board;Carte numerique (Artix-7 XC7A100T, FX3 USB 3, alimentation);1;abs, alumina, brass, copper, fr4, fused_silica, gold, pa66_gf30, pmma, steel;11,45
+Sonde double tete;probe_frame;Chassis / dissipateur sonde (Al 6061-T6 usine);1;aluminium_6061, silicone;28,51
+Sonde double tete;cable_clamp;Bride de cable (inox 0.3 mm);1;stainless_304;0,08
+Sonde double tete;probe_harness;Faisceau interne USB 3 (micro-coax + alim) et fiche;1;copper, pa66_gf30, pvc, steel, tpu;0,26
+Sonde double tete;probe_button;Touche Freeze (silicone) + guides de lumiere (PC);1;polycarbonate, silicone;0,38
+Sonde double tete;lin_stack;Tete lineaire 7.5 MHz - empilement acoustique (128 el.);1;alumina, copper, pet, pmma, silicone;2,94
+Sonde double tete;conv_stack;Tete convexe 3.5 MHz - empilement acoustique (128 el., R40);1;alumina, copper, pet, pmma, silicone;15,25
+Crayon CW;p_body;Corps du crayon Doppler continu (PC/ABS medical);1;abs;7,53
+Crayon CW;p_grip;Grip TPE du crayon;1;tpu;0,85
+Crayon CW;p_head;Tete CW 2 MHz - cristaux en D emission / reception;1;abs, alumina, brass, pmma, pvc;2,93
+Crayon CW;p_boot;Manchon anti-pliage du crayon (TPU);1;tpu;0,5
+Boitier de poche;unit_battery;Batterie Li-ion polymere 3.85 V 6000 mAh (pochette + PCM);1;abs, aluminium_5083, fr4, nickel_200, pa66_gf30, pet;101,12
+Boitier de poche;unit_rear;Coque arriere boitier (PC/fibre de verre);1;abs, polycarbonate;23,21
+Boitier de poche;kick_pin;Axe de bequille (inox, d1.6);1;stainless_304;0,45
+Boitier de poche;unit_kickstand;Bequille (inox 304, 0.8 mm);1;stainless_304;16,0
+Boitier de poche;unit_buttons;Boutons (marche, gain +/-, FREEZE);1;aluminium_6061, pmma, polycarbonate, steel;1,05
+Boitier de poche;unit_speaker_flex;Haut-parleur, nappe principale, antenne;1;abs, copper, fr4, pa66_gf30, pet, pu_foam;0,47
+Boitier de poche;unit_bumpers;Coins antichoc sculptes (TPU graphite);1;tpu;2,23
+Boitier de poche;unit_display;Module ecran 5.5in 1080x1920 (verre, dalle, retroeclairage) - image echographique;1;abs, fr4, glass_soda_lime, pa66_gf30, pet, polycarbonate, stainless_304;98,51
+Boitier de poche;unit_midframe;Chassis milieu boitier (Al 6061 anodise graphite);1;aluminium_6061, pa66_gf30;47,92
+Boitier de poche;unit_board;Carte mere boitier (i.MX 8M Plus, LPDDR4, eMMC, PMIC, Wi-Fi);1;abs, alumina, brass, copper, fr4, fused_silica, gold, pa66_gf30, steel;5,71
+Boitier de poche;unit_subboard;Sous-carte port de charge (USB-C, protection, micro);1;abs, alumina, brass, copper, fr4, gold, pa66_gf30, pmma, steel;1,77
+Boitier de poche;unit_flap;Clapet TPU du port de charge (attache);1;tpu;0,17
+Boitier de poche;screw_m16x4;Vis M1.6x4 tete cylindrique bombee Torx T5 (A2);10;stainless_304;0,1
+Valise et accessoires;c_tray;Plateau mousse EVA decoupe (5 sondes, boitier, chargeur);1;eva_foam;516,15
+Valise et accessoires;a_charger;Chargeur secteur USB-C PD 20 W (fiche Europlug);1;brass, pa66_gf30, polycarbonate;77,86
+Valise et accessoires;c_low;Mousse inferieure EVA (cables, gel, housses);1;eva_foam;456,63
+Valise et accessoires;a_gel;Flacon de gel de contact 250 ml;1;hdpe, pet, pp;244,44
+Valise et accessoires;a_covers;Boite de housses steriles;1;cardboard, pet;309,11
+Valise et accessoires;k_e;Cable USB 3 blinde 1.5 m range (e);1;tpu;24,99
+Valise et accessoires;usb_plug;Fiche USB-C verrouillee 2 vis M2 (surmoulage TPU, coque inox, vis moletees);4;abs, brass, pa66_gf30, stainless_304, tpu;6,6
+Valise et accessoires;k_v;Cable USB 3 blinde 1.5 m range (v);1;tpu;24,91
+Valise et accessoires;k_s;Cable USB 3 blinde 1.5 m range (s);1;tpu;25,15
+Valise et accessoires;k_d;Cable USB 3 blinde 1.5 m range (d);1;tpu;24,98
+Valise et accessoires;k_p;Cable coaxial double du crayon (1.2 m);1;pvc, tpu;17,05
+Valise et accessoires;k_u;Cable de charge USB-C / USB-C (1 m);1;stainless_304, tpu;15,58
+Valise et accessoires;lemo_ffa;LEMO FFA.00.250.CTAC27 (fiche coaxiale 50 ohm);2;brass, ptfe;5,16
+Valise et accessoires;c_base;Valise - cuve (polypropylene copolymere);1;pp;1168,04
+Valise et accessoires;c_label;Etiquette de la valise;1;pet, polycarbonate;0,22
+Valise et accessoires;c_valve;Valve d'equilibrage de pression (membrane PTFE);1;pa66_gf30, ptfe;3,64
+Valise et accessoires;c_lid;Valise - couvercle (polypropylene copolymere);1;abs, pp;755,68
+Valise et accessoires;c_gasket;Joint d'etancheite silicone du couvercle;1;silicone;16,79
+Valise et accessoires;c_lidfoam;Mousse alveolee du couvercle;1;eva_foam;311,91
+Valise et accessoires;c_card;Carte de contenu (PET imprime);1;pet;5,01
+Valise et accessoires;c_latch;Fermoir a levier (PA66 GF);2;abs, pa66_gf30;18,52
+Valise et accessoires;c_pin4_60;Axe inox d4 x 59;2;stainless_304;5,94
+Valise et accessoires;c_handle;Poignee rabattable (PA66 GF, grip TPE);1;pa66_gf30, tpu;47,9
+Valise et accessoires;c_pin5;Axe inox d5 x 15;2;stainless_304;2,34
+Valise et accessoires;c_pin4_52;Axe inox d4 x 52;3;stainless_304;5,17
+Valise et accessoires;c_foot;Pied antiderapant TPU;4;tpu;2,18
+Valise et accessoires;c_bush;Douille inox de cadenas;4;stainless_304;2,32

@@ -1,0 +1,10 @@
+Port de charge (unit_subboard) - fichiers de fabrication generes le 02/12/2026
+
+Dimensions : 54.0 x 15.6 mm   Epaisseur : 0.8 mm   Couches : 4
+Signaux : L1, L4   Plans : L2 (GND), L3 (VBUS)
+Piste et isolement mini : 0.10 mm   Via : 0.40 / 0.20 mm, 75 vias traversants, recouverts de vernis
+Reseaux : 18   Composants : 11   Finition : ENIG   Vernis : vert   Serigraphie : blanche
+
+Routage controle par calcul (ecart mini, continuite de chaque reseau, vias d'alimentation sur leur plan) : 0 defaut.
+NON FAIT : simulation et essai du circuit, adaptation des paires rapides (LVDS, USB 3) en longueur et en impedance,
+empilage valide avec un fabricant, revue par un concepteur de cartes. Ces etapes sont necessaires avant commande.

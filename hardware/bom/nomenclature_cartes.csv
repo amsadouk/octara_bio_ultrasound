@@ -1,0 +1,97 @@
+﻿Carte;Repères;Qté;Fabricant;Référence;Valeur;Boîtier;Broches;Face;Plan lu
+vol_board;U3;1;ams OSRAM;AS5600-ASOM;;SOIC-8 4.9 x 3.9;8;dessous;ams DS000365 v1-06 p. 3, 35-36 (lands: IPC-7351 nominal, not given by ams)
+vol_board;C8;1;Murata;GRM155R71C104KA88D;100 nF 16 V X7R;0402;2;dessous;Murata reference sheet 2026-06, p. 2 and 27
+vol_board;U1;1;STMicroelectronics;STM32G031G8U6;;UFQFPN28 (A0B0) 4 x 4;28;dessus;ST DS12992 rev. 4 p. 33, 104-105
+vol_board;C1;1;Murata;GRM155R61A475MEAAD;4.7 uF 10 V X5R;0402;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
+vol_board;C2-C3;2;Murata;GRM033R60J104KE19D;100 nF 6.3 V;0201;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
+vol_board;U2;1;Texas Instruments;DRV8428RTER;;WQFN-16 (RTE0016C) 3 x 3;16;dessus;"TI SLOSE54C p. 3, 46-47 (4219117/B); mark p. 38-40"
+vol_board;C4, C9;2;Murata;GRM188R61A226ME15D;22 uF 10 V X5R;0603;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
+vol_board;C5;1;Murata;GRM033R61A103KA01D;10 nF;0201;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
+vol_board;C6;1;Murata;GRM155R61A105KE15D;1 uF 10 V X5R;0402;2;dessus;Murata reference sheet 2017-11, p. 1 and 25
+vol_board;R1;1;Yageo;RC0402FR-07;34 k 1 %;0402;2;dessus;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+vol_board;R2, R5;2;Yageo;RC0402FR-0710KL;10 k 1 %;0402;2;dessus;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+vol_board;R3-R4;2;Yageo;RC0402FR-074K7L;4.7 k 1 %;0402;2;dessus;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+afe_board;U1-U8, U21-U28;16;Microchip;HV2701TQ-G;;TQFP-48 (Y8X) 7 x 7;48;deux faces;Microchip DS20005391E p. 18-20 (C04-300-Y8X)
+afe_board;U17-U18;2;Texas Instruments;AFE5832LPZAV;;NFBGA-289 (ZAV) 15 x 15;289;dessus;TI MPBG777 (4208156/A)
+afe_board;U19-U20;2;Texas Instruments;TX7332ZBX;;NFBGA-260 (ZBX0260A) 17 x 11;260;dessus;TI MPBGAO3 (4223805/A)
+afe_board;C1-C26, C87-C112, C141-C154;66;Murata;GRM155R71C104KA88D;100 nF 16 V X7R;0402;2;deux faces;Murata reference sheet 2026-06, p. 2 and 27
+afe_board;C52-C77;26;Murata;GRM033R61A103KA01D;10 nF 10 V X7R;0201;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
+afe_board;C28-C41, C114-C139;40;Murata;GRM155R61A105KE15D;1 uF 10 V X5R;0402;2;deux faces;Murata reference sheet 2017-11, p. 1 and 25
+afe_board;C42-C45;4;Murata;GRM188R72A104KA35D;100 nF 100 V X7R;0603;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
+afe_board;R1-R8;8;Yageo;RC0402FR-0749R9L;49.9 ohm 1 %;0402;2;dessus;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+afe_board;C79-C81;3;Murata;GRJ32DR72A225KE11L;2.2 uF 100 V X7R;1210;2;dessus;Murata reference sheet 2026-06, p. 2 and 27 (end band: 0.3 minimum only)
+afe_board;J3;1;Samtec;QSH-060-01-L-D;;0.5 mm socket, 2 x 60 + ground;120;dessus;"Samtec QSH rev. BJ sheet 1; footprint rev. M"
+afe_board;U29-U30;2;Analog Devices;LT8365EMSE#PBF;;MSOP-16E (MSE16(12));12;dessous;ADI LT8365 rev. 0 p. 27 (05-08-1871 rev. D)
+afe_board;L1-L2;2;Coilcraft;XAL4030-472MEC;;shielded inductor 4.0 x 4.0 x 3.1;2;dessous;Coilcraft doc. 806 (02/25/26) p. 4
+afe_board;C83-C84;2;Murata;GRM32ER72A105KA01L;1 uF 100 V X7R;1210;2;dessous;Murata reference sheet 2026-06, p. 2 and 27 (end band: 0.3 minimum only)
+afe_board;C85-C86;2;Murata;GRM21BR61C106KE15L;10 uF 16 V;0805;2;dessous;Murata reference sheet 2026-06, p. 2 and 27
+dig_board;U1;1;AMD;XC7A100T-1CSG324C;;CSBGA-324 (CSG324) 15 x 15;324;dessous;AMD UG475 v1.20 fig. 4-9
+dig_board;U2;1;Infineon;CYUSB3014-BZXC;;FBGA-121 10 x 10;121;dessous;"Infineon 001-52136 *Z fig. 30; AN70707"
+dig_board;U3;1;Winbond;W25Q128JVEIQ;;WSON-8 (E) 8 x 6;8;dessous;"Winbond W25Q128JV rev. M 10.4; land: IPC-7351B nominal (none published)"
+dig_board;Y1;1;Abracon;ASTX-H11-40.000MHZ-T;40.000 MHz;TCXO 3.2 x 2.5 x 1.0;4;dessous;Abracon ASTX-H11 (05.13.15) p. 2
+dig_board;Y2;1;Abracon;ASTX-H11-19.200MHZ-T;19.200 MHz;TCXO 3.2 x 2.5 x 1.0;4;dessous;Abracon ASTX-H11 (05.13.15) p. 2
+dig_board;J2;1;Samtec;QTH-060-03-L-D;;0.5 mm terminal strip, 2 x 60 + ground;120;dessous;"Samtec QTH rev. BS sheet 1, 3; footprint rev. M"
+dig_board;C1-C24, C70-C105, C108, C126-C127, C129-C130;65;Murata;GRM033R60J104KE19D;100 nF 6.3 V;0201;2;deux faces;Murata reference sheet 2026-06, p. 2 and 27
+dig_board;C25-C30, C37-C42;12;Murata;GRM155R61A475MEAAD;4.7 uF 10 V;0402;2;dessous;Murata reference sheet 2026-06, p. 2 and 27
+dig_board;C106-C107;2;Murata;GRM155R60J106ME15D;10 uF 6.3 V;0402;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
+dig_board;C109, C114, C117, C120, C128;5;Murata;GRM155R71C104KA88D;100 nF 16 V X7R;0402;2;deux faces;Murata reference sheet 2026-06, p. 2 and 27
+dig_board;R20-R21, R36-R37;4;Yageo;RC0402FR-074K7L;4.7 k 1 %;0402;2;deux faces;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+dig_board;R22;1;Yageo;RC0402FR-07330RL;330 ohm 1 %;0402;2;dessous;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+dig_board;R1-R4;4;Yageo;RC0402FR-0722RL;22 ohm 1 %;0402;2;dessous;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+dig_board;C110-C111;2;Murata;GRM033R61A103KA01D;10 nF 10 V;0201;2;dessous;Murata reference sheet 2026-06, p. 2 and 27
+dig_board;R23;1;Yageo;RC0402FR-076K04L;6.04 k 1 %;0402;2;dessous;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+dig_board;R24;1;Yageo;RC0402FR-07200RL;200 ohm 1 %;0402;2;dessous;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+dig_board;R25-R27, R38;4;Yageo;RC0402FR-0710KL;10 k 1 %;0402;2;deux faces;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+dig_board;C112, C122-C125;5;Murata;GRM155R61A105KE15D;1 uF 10 V X5R;0402;2;deux faces;Murata reference sheet 2017-11, p. 1 and 25
+dig_board;U4-U6;3;Texas Instruments;TPS62130RGTR;;VQFN-16 (RGT0016C) 3 x 3;16;dessus;TI tps62130 p. 40-41 (4222419/E)
+dig_board;L1-L3;3;Murata;DFE252012F-1R0M=P2;;metal-alloy inductor 2.5 x 2.0 x 1.2;2;dessus;Murata J(E)TE243A-0017D-01 p. 1, 5 (no marking)
+dig_board;C50-C55;6;Murata;GRM188R61A226ME15D;22 uF 10 V;0603;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
+dig_board;C113, C116, C119;3;Murata;GRM21BR61C106KE15L;10 uF 16 V;0805;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
+dig_board;C115, C118, C121;3;Murata;GRM155R71H332KA01D;3.3 nF 50 V X7R;0402;2;dessus;"Murata reference sheet 2026-06, p. 2 and 27 (same body and lands as the 0402 above; sheet of this value not opened)"
+dig_board;R28;1;Yageo;RC0402FR-0775KL;75 k 1 %;0402;2;dessus;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+dig_board;R29, R31;2;Yageo;RC0402FR-07300KL;300 k 1 %;0402;2;dessus;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+dig_board;R30, R32;2;Yageo;RC0402FR-07150KL;150 k 1 %;0402;2;dessus;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+dig_board;R33;1;Yageo;RC0402FR-07120KL;120 k 1 %;0402;2;dessus;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+dig_board;R34-R35;2;Yageo;RC0402FR-07100KL;100 k 1 %;0402;2;dessus;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+dig_board;U7;1;Texas Instruments;TPS7A2033PDBVR;3.3 V;SOT-23-5 (DBV0005A);5;dessus;TI tps7a20 p. 56-57 (4214839/K)
+dig_board;U8;1;Texas Instruments;TPS7A2025PDBVR;2.5 V;SOT-23-5 (DBV0005A);5;dessus;TI tps7a20 p. 56-57 (4214839/K)
+dig_board;C60;1;KEMET;T520V107M010ATE025;100 uF 10 V;EIA 7343-19 (V);2;dessus;KEMET T2076_T52X-530 (2026-10-26) p. 9, 37, 43
+dig_board;U9;1;Bosch Sensortec;BMI270;;LGA-14 3.0 x 2.5;14;dessus;Bosch BST-BMI270-DS000 8.1, 8.3
+dig_board;U10;1;Texas Instruments;TMP117AIDRVR;;WSON-6 (DRV0006B) 2 x 2;6;dessus;TI tmp117 p. 40-41 (4223922/A)
+dig_board;J1;1;Hirose;DF36-20S-0.4V(52);;micro-coax receptacle, 20 x 0.4 mm;20;dessus;"Hirose EDC3-320369-03; DF36 catalogue p. 5 (contours scaled from the drawing)"
+dig_board;U11-U12;2;Texas Instruments;TPD4E05U06DQAR;;USON-10 (DQA0010A) 1 x 2.5;10;dessus;TI tpd4e05u06 p. 28-29 (4220328/A)
+dig_board;SW1;1;C&K;PTS810 SJM 250 SMTR LFS;;tactile switch 4.2 x 3.2 x 2.5;4;dessus;C&K PTS 810 series p. B-32
+dig_board;D1-D2;2;Kingbright;APTF1616LSEEZGKQBKC;;RGB LED 1.6 x 1.6 x 0.7;4;dessus;Kingbright DSAO4453 rev. V.9B p. 1
+dig_board;R10-R15;6;Yageo;RC0402FR-071KL;1 k 1 %;0402;2;dessus;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+unit_board;J6;1;GCT;USB4525-03-A;;USB Type-C receptacle, 24 contacts, mid-mount;24;dessus;GCT USB4525 rev. A2 sheets 1-2
+unit_board;U1;1;NXP;MIMX8ML8DVNLZAB;;FCBGA-548 (SOT2047-1) 15 x 15;548;dessus;NXP SOT2047-1 (98ASA01539D), ball map extracted from the drawing
+unit_board;U2;1;Micron;MT53E1G32D2FW-046 WT:B;;TFBGA-200 (FW) 10 x 14.5;200;dessus;Micron 200b z32m rev. F fig. 6 and 9
+unit_board;U3;1;Kioxia;THGAMVG9T23BAIL;;WFBGA-153 11.5 x 13;153;dessous;Kioxia P-WFBGA153-1113-0.50
+unit_board;C1-C12, C62-C73;24;Murata;GRM033R60J104KE19D;100 nF 6.3 V;0201;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
+unit_board;U4;1;NXP;PCA9450CHNY;;HVQFN-56 (SOT949-6) 7 x 7;56;dessus;NXP PCA9450 rev. 2.3 fig. 26-29 (98ASA01369D)
+unit_board;U5;1;Texas Instruments;BQ25895RTWR;;WQFN-24 (RTW) 4 x 4;24;dessus;TI bq25895 rev. C p. 62-64 (4206244/C, 4211120-3/D)
+unit_board;L1;1;Murata;DFE252012F-1R0M=P2;;metal-alloy inductor 2.5 x 2.0 x 1.2;2;dessus;Murata J(E)TE243A-0017D-01 p. 1, 5 (no marking)
+unit_board;U6;1;Texas Instruments;TPS25751DREFR;;WQFN-38 (REF0038A) 6 x 4;38;dessus;TI tps25751 p. 80-81 (4226763/C)
+unit_board;U7;1;Analog Devices (Maxim);MAX98357AETE+;;TQFN-16 (T1633+4) 3 x 3;16;dessus;Maxim 21-0136 rev. S, 90-0031 rev. C (archived copies)
+unit_board;U8;1;Murata;LBEE5HY1MW;;LGA-72 7.9 x 7.3;72;dessus;Murata Type 1MW rev. R p. 49 (fig. 26)
+unit_board;J5;1;Hirose;U.FL-R-SMT-1(60);;coaxial receptacle 2.6 x 2.6 x 1.25;2;dessus;Hirose EDC3-302540-60 rev. 2
+unit_board;J1;1;Hirose;BM28B0.6-40DS/2-0.35V(53);;board-to-FPC receptacle, 0.35 mm;40;dessus;Hirose EDC-363042-53-00 rev. 1 sheet 1 (contours scaled from the drawing)
+unit_board;J2;1;Hirose;BM28B0.6-24DS/2-0.35V(53);;board-to-FPC receptacle, 0.35 mm;24;dessus;Hirose EDC-364666-53-00 rev. 1 sheet 1 (contours scaled from the drawing)
+unit_board;J3;1;Hirose;BM28B0.6-10DS/2-0.35V(53);;board-to-FPC receptacle, 0.35 mm;10;dessus;Hirose EDC-365298-53-00 rev. 1 sheet 1 (contours scaled from the drawing)
+unit_board;J4;1;Hirose;BM28B0.6-20DS/2-0.35V(53);;board-to-FPC receptacle, 0.35 mm;20;dessus;Hirose EDC-365212-53-00 rev. 1 sheet 1 (contours scaled from the drawing)
+unit_board;U10;1;Texas Instruments;TUSB1002AIRGER;;VQFN-24 (RGE0024H) 4 x 4;24;dessus;TI tusb1002a p. 35-36 (4219016/A)
+unit_board;U11;1;Texas Instruments;TPS25200DRVR;;WSON-6 (DRV0006A) 2 x 2;6;dessus;TI tps25200 rev. F p. 28-29 (4222173/D)
+unit_board;C20-C23;4;Murata;GRM155R60J106ME15D;10 uF 6.3 V;0402;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
+unit_board;C24-C27, C30-C49;24;Murata;GRM155R71C104KA88D;100 nF 16 V X7R;0402;2;deux faces;Murata reference sheet 2026-06, p. 2 and 27
+unit_board;C50-C61;12;Murata;GRM033R61A103KA01D;10 nF 10 V X7R;0201;2;dessous;Murata reference sheet 2026-06, p. 2 and 27
+unit_board;U9;1;Texas Instruments;BQ27441DRZR-G1A;;VSON-12 (DRZ0012A) 4 x 2.5;12;dessous;TI bq27441-g1 p. 25-26 (4218895/B)
+unit_subboard;J1;1;GCT;USB4525-03-A;;USB Type-C receptacle, 24 contacts, mid-mount;24;dessus;GCT USB4525 rev. A2 sheets 1-2
+unit_subboard;D1;1;Kingbright;APA2106SGC;;right-angle LED 2.1 x 1.0 x 0.6;2;dessus;Kingbright DSAD1020 rev. V.9 p. 1, 4
+unit_subboard;R2;1;Yageo;RC0402FR-071KL;1 k 1 %;0402;2;dessus;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+unit_subboard;U1;1;Texas Instruments;TPD8S300ARUKR;;WQFN-20 (RUK0020B) 3 x 3;20;dessus;TI tpd8s300a p. 33-34 (4222676/A)
+unit_subboard;C1, C3;2;Murata;GRM188R72A104KA35D;100 nF 100 V X7R;0603;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
+unit_subboard;C2;1;Murata;GRM155R61A105KE15D;1 uF 10 V X5R;0402;2;dessus;Murata reference sheet 2017-11, p. 1 and 25
+unit_subboard;R1;1;Yageo;RC0402FR-07100KL;100 k 1 %;0402;2;dessus;"Yageo RC0402 V.3 p. 4; mounting V.10 p. 4"
+unit_subboard;J2;1;Hirose;BM28B0.6-20DS/2-0.35V(53);;board-to-FPC receptacle, 0.35 mm;20;dessus;Hirose EDC-365212-53-00 rev. 1 sheet 1 (contours scaled from the drawing)
+unit_subboard;MK1;1;TDK InvenSense;MMICT5848-00-012;;MEMS microphone 3.50 x 2.65 x 0.98, bottom port;8;dessus;TDK DS-000479 rev. 1.0 p. 37, 39
+unit_subboard;C4;1;Murata;GRM155R71C104KA88D;100 nF 16 V X7R;0402;2;dessus;Murata reference sheet 2026-06, p. 2 and 27
